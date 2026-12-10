@@ -8,6 +8,8 @@ Marketplaces let sellers generate listings with AI. A model writing sales copy f
 
 > Reference build by an AI product manager: [PRD](PRD.md) → [eval plan with gates set first](EVAL_PLAN.md) → build → **blind evals, including a failed first run** → design change → a fresh blind pass → **a red team with the code open, which broke it**. Not affiliated with any marketplace.
 
+> **Why it stops here:** after the red team broke v0.2, I chose not to build a v0.3. A third version would add one more checker to a portfolio already full of them, and it wouldn't fix what was actually missing: outside users. [The decision and its reasoning →](https://github.com/vishalhabib99/ai-pm-portfolio/blob/main/memos/2026-10-what-i-decided-not-to-build.md#6-redesigning-listing-claim-check-after-the-red-team-broke-it)
+
 ## What it checks
 
 | Claim | Example it catches | High harm? |
